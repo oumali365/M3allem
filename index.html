@@ -1,1 +1,1013 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معلم | خدمات منزلية موثوقة في المغرب</title>
+    <meta name="description" content="احجز سباك، كهربائي، تقني تبريد أو أي حرفي معتمد في دقائق. عربون محمي، حرفيون موثقون، والباقي بعد إتمام الخدمة.">
+    <meta property="og:title" content="معلم | خدمات منزلية موثوقة">
+    <meta property="og:description" content="أقرب معلم موثوق في بيتك، بأسرع وقت. عربون صغير، ضمان كامل.">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        arabic: ['Tajawal', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            800: '#115e59',
+                            900: '#134e4a',
+                        },
+                        accent: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'float-slow': 'float 8s ease-in-out infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Tajawal', sans-serif; }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        .hero-pattern {
+            background-image: 
+                radial-gradient(circle at 20% 30%, rgba(20, 184, 166, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(245, 158, 11, 0.12) 0%, transparent 40%);
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px -12px rgba(15, 118, 110, 0.2);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #14b8a6 0%, #f59e0b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+        .faq-item.open .faq-content {
+            max-height: 300px;
+        }
+        .faq-item.open .faq-icon {
+            transform: rotate(45deg);
+        }
+        .faq-icon {
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+
+<body class="font-arabic bg-slate-50 text-slate-800 antialiased">
+
+<!-- ============ NAVBAR ============ -->
+<nav class="fixed top-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16 md:h-20">
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-2 group">
+                <div class="w-10 h-10 md:w-11 md:h-11 bg-gradient-to-br from-primary-600 to-primary-800 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-105 transition">
+                    <i class="fas fa-tools text-white text-lg"></i>
+                </div>
+                <div>
+                    <span class="text-xl md:text-2xl font-extrabold text-primary-800">معلم</span>
+                    <span class="hidden sm:block text-[10px] text-slate-500 font-medium -mt-1">خدمات موثوقة</span>
+                </div>
+            </a>
+
+            <!-- Desktop Links -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#home" class="text-slate-700 hover:text-primary-600 font-medium transition">الرئيسية</a>
+                <a href="#services" class="text-slate-700 hover:text-primary-600 font-medium transition">الخدمات</a>
+                <a href="#how" class="text-slate-700 hover:text-primary-600 font-medium transition">كيف نعمل</a>
+                <a href="#artisans" class="text-slate-700 hover:text-primary-600 font-medium transition">للحرفيين</a>
+                <a href="#faq" class="text-slate-700 hover:text-primary-600 font-medium transition">الأسئلة</a>
+            </div>
+
+            <!-- CTA -->
+            <div class="hidden md:flex items-center gap-3">
+                <a href="#" class="text-primary-700 hover:text-primary-800 font-semibold px-4 py-2 transition">دخول</a>
+                <a href="#cta" class="bg-accent-500 hover:bg-accent-600 text-white font-bold px-5 py-2.5 rounded-xl shadow-lg shadow-accent-500/30 transition transform hover:-translate-y-0.5">
+                    احجز خدمة
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn" class="md:hidden text-slate-700 text-2xl p-2" aria-label="القائمة">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden pb-4 border-t border-slate-100 pt-3">
+            <div class="flex flex-col gap-1">
+                <a href="#home" class="text-slate-700 hover:bg-slate-50 font-medium py-2.5 px-3 rounded-lg">الرئيسية</a>
+                <a href="#services" class="text-slate-700 hover:bg-slate-50 font-medium py-2.5 px-3 rounded-lg">الخدمات</a>
+                <a href="#how" class="text-slate-700 hover:bg-slate-50 font-medium py-2.5 px-3 rounded-lg">كيف نعمل</a>
+                <a href="#artisans" class="text-slate-700 hover:bg-slate-50 font-medium py-2.5 px-3 rounded-lg">للحرفيين</a>
+                <a href="#faq" class="text-slate-700 hover:bg-slate-50 font-medium py-2.5 px-3 rounded-lg">الأسئلة</a>
+                <a href="#cta" class="mt-2 bg-accent-500 text-white text-center font-bold py-3 rounded-xl">احجز خدمة الآن</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section id="home" class="relative pt-24 md:pt-32 pb-16 md:pb-24 overflow-hidden bg-gradient-to-br from-primary-900 via-primary-800 to-primary-700">
+    <div class="absolute inset-0 hero-pattern"></div>
+    
+    <!-- Decorative elements -->
+    <div class="absolute top-20 right-10 w-72 h-72 bg-primary-500/20 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-10 left-10 w-96 h-96 bg-accent-500/15 rounded-full blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            
+            <!-- Text Content -->
+            <div class="text-white">
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 mb-6">
+                    <span class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></span>
+                    <span class="text-sm font-medium">خدمات منزلية موثوقة في كل مدن المغرب</span>
+                </div>
+                
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+                    معلم موثوق،<br>
+                    <span class="text-accent-400">في بيتك، في أي وقت</span>
+                </h1>
+                
+                <p class="text-lg md:text-xl text-primary-100 leading-relaxed mb-8 max-w-xl">
+                    احجز سباك، كهربائي، تقني تبريد أو أي حرفي معتمد في دقائق.
+                    ادفع <strong class="text-white">عربوناً صغيراً</strong> والباقي بعد إتمام الخدمة.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-3 mb-10">
+                    <a href="#services" class="bg-accent-500 hover:bg-accent-600 text-white font-bold text-center px-8 py-4 rounded-xl shadow-2xl shadow-accent-500/40 transition transform hover:-translate-y-1 flex items-center justify-center gap-2">
+                        <i class="fas fa-search"></i>
+                        احجز خدمة الآن
+                    </a>
+                    <a href="#artisans" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/30 text-white font-bold text-center px-8 py-4 rounded-xl transition flex items-center justify-center gap-2">
+                        <i class="fas fa-hard-hat"></i>
+                        انضم كحرفي
+                    </a>
+                </div>
+
+                <!-- Trust badges -->
+                <div class="flex flex-wrap gap-x-6 gap-y-3 text-sm text-primary-100">
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-shield-alt text-emerald-400"></i>
+                        <span>حرفيون موثقون</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-lock text-accent-400"></i>
+                        <span>عربون محمي</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-undo text-emerald-400"></i>
+                        <span>ضمان الإرجاع</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-headset text-accent-400"></i>
+                        <span>دعم 24/7</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visual / Mockup -->
+            <div class="relative animate-float-slow">
+                <!-- Main App Card -->
+                <div class="relative bg-white rounded-3xl shadow-2xl p-6 md:p-7 max-w-md mx-auto">
+                    <!-- Header -->
+                    <div class="flex justify-between items-center mb-5">
+                        <span class="bg-primary-100 text-primary-700 text-xs font-bold px-3 py-1.5 rounded-full">
+                            <i class="fas fa-wrench ml-1"></i> سباكة
+                        </span>
+                        <span class="flex items-center gap-1 text-sm font-bold text-slate-700">
+                            <i class="fas fa-star text-accent-500"></i>
+                            4.9
+                        </span>
+                    </div>
+                    
+                    <h3 class="text-xl font-bold text-slate-900 mb-1">إصلاح تسرب المياه</h3>
+                    <p class="text-sm text-slate-500 mb-5">خدمة عاجلة - خلال ساعة</p>
+
+                    <!-- Artisan -->
+                    <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl mb-5">
+                        <div class="w-12 h-12 bg-gradient-to-br from-primary-500 to-primary-700 rounded-full flex items-center justify-center text-white font-bold text-lg">
+                            ي
+                        </div>
+                        <div class="flex-1">
+                            <p class="font-bold text-slate-900 text-sm">يوسف الإدريسي</p>
+                            <p class="text-xs text-slate-500 flex items-center gap-1">
+                                <i class="fas fa-map-marker-alt text-primary-500"></i>
+                                المعاريف، الدار البيضاء
+                            </p>
+                        </div>
+                        <i class="fas fa-check-circle text-emerald-500 text-xl" title="موثق"></i>
+                    </div>
+
+                    <!-- Price -->
+                    <div class="flex items-center justify-between p-4 bg-gradient-to-r from-primary-50 to-accent-50 rounded-xl border border-primary-100">
+                        <div>
+                            <p class="text-xs text-slate-500 mb-0.5">العربون المطلوب</p>
+                            <p class="text-2xl font-extrabold text-primary-700">50 <span class="text-sm font-bold">درهم</span></p>
+                        </div>
+                        <button class="bg-primary-700 hover:bg-primary-800 text-white font-bold text-sm px-5 py-2.5 rounded-lg transition">
+                            تأكيد الحجز
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Floating Badge: Verified -->
+                <div class="absolute -top-4 -right-4 md:-right-6 bg-white rounded-2xl shadow-xl px-4 py-3 flex items-center gap-2 animate-float">
+                    <div class="w-8 h-8 bg-emerald-100 rounded-full flex items-center justify-center">
+                        <i class="fas fa-check text-emerald-600 text-sm"></i>
+                    </div>
+                    <span class="text-xs font-bold text-slate-700">حرفي موثق</span>
+                </div>
+
+                <!-- Floating Badge: Protected -->
+                <div class="absolute -bottom-4 -left-4 md:-left-6 bg-white rounded-2xl shadow-xl px-4 py-3 flex items-center gap-2 animate-float" style="animation-delay: 1s;">
+                    <div class="w-8 h-8 bg-accent-100 rounded-full flex items-center justify-center">
+                        <i class="fas fa-lock text-accent-600 text-sm"></i>
+                    </div>
+                    <span class="text-xs font-bold text-slate-700">عربون محمي</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+            <span class="text-primary-600 font-bold text-sm uppercase tracking-wider">خدماتنا</span>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 mt-3 mb-4">
+                كل ما تحتاجه، في منصة واحدة
+            </h2>
+            <p class="text-lg text-slate-600">
+                حرفيون معتمدون في مختلف التخصصات، جاهزون للتدخل في أي وقت
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- Service 1 -->
+            <div class="card-hover reveal bg-white border border-slate-200 rounded-2xl p-7 group cursor-pointer hover:border-primary-300">
+                <div class="w-14 h-14 bg-gradient-to-br from-blue-500 to-blue-700 rounded-2xl flex items-center justify-center mb-5 group-hover:scale-110 transition">
+                    <i class="fas fa-faucet-drip text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 mb-2">السباكة</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                    تسربات المياه، تركيب الصنابير، صيانة الأنابيب والسخانات
+                </p>
+                <span class="text-primary-600 font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                    احجز الآن <i class="fas fa-arrow-left"></i>
+                </span>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="card-hover reveal bg-white border border-slate-200 rounded-2xl p-7 group cursor-pointer hover:border-primary-300">
+                <div class="w-14 h-14 bg-gradient-to-br from-yellow-500 to-amber-600 rounded-2xl flex items-center justify-center mb-5 group-hover:scale-110 transition">
+                    <i class="fas fa-bolt text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 mb-2">الكهرباء</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                    إصلاح الأعطال، تركيبات كهربائية، صيانة لوحات التوزيع
+                </p>
+                <span class="text-primary-600 font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                    احجز الآن <i class="fas fa-arrow-left"></i>
+                </span>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="card-hover reveal bg-white border border-slate-200 rounded-2xl p-7 group cursor-pointer hover:border-primary-300">
+                <div class="w-14 h-14 bg-gradient-to-br from-cyan-500 to-teal-600 rounded-2xl flex items-center justify-center mb-5 group-hover:scale-110 transition">
+                    <i class="fas fa-snowflake text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 mb-2">التبريد والتكييف</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                    تركيب مكيفات، تنظيف، شحن غاز، صيانة الثلاجات
+                </p>
+                <span class="text-primary-600 font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                    احجز الآن <i class="fas fa-arrow-left"></i>
+                </span>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="card-hover reveal bg-white border border-slate-200 rounded-2xl p-7 group cursor-pointer hover:border-primary-300">
+                <div class="w-14 h-14 bg-gradient-to-br from-amber-600 to-orange-700 rounded-2xl flex items-center justify-center mb-5 group-hover:scale-110 transition">
+                    <i class="fas fa-hammer text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 mb-2">النجارة</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                    إصلاح الأثاث، تركيب الأبواب والنوافذ، تفصيل حسب الطلب
+                </p>
+                <span class="text-primary-600 font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                    احجز الآن <i class="fas fa-arrow-left"></i>
+                </span>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="card-hover reveal bg-white border border-slate-200 rounded-2xl p-7 group cursor-pointer hover:border-primary-300">
+                <div class="w-14 h-14 bg-gradient-to-br from-pink-500 to-rose-600 rounded-2xl flex items-center justify-center mb-5 group-hover:scale-110 transition">
+                    <i class="fas fa-paint-roller text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 mb-2">الصباغة والديكور</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                    دهان الجدران، ديكورات حديثة، ترميم وإصلاح
+                </p>
+                <span class="text-primary-600 font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                    احجز الآن <i class="fas fa-arrow-left"></i>
+                </span>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="card-hover reveal bg-white border border-slate-200 rounded-2xl p-7 group cursor-pointer hover:border-primary-300">
+                <div class="w-14 h-14 bg-gradient-to-br from-slate-600 to-slate-800 rounded-2xl flex items-center justify-center mb-5 group-hover:scale-110 transition">
+                    <i class="fas fa-screwdriver-wrench text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 mb-2">صيانة عامة</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                    إصلاحات صغيرة، تركيب الأجهزة، خدمات متنوعة
+                </p>
+                <span class="text-primary-600 font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                    احجز الآن <i class="fas fa-arrow-left"></i>
+                </span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section id="how" class="py-20 md:py-28 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+            <span class="text-primary-600 font-bold text-sm uppercase tracking-wider">كيف نعمل</span>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 mt-3 mb-4">
+                4 خطوات فقط، وخدمتك جاهزة
+            </h2>
+            <p class="text-lg text-slate-600">
+                عملية بسيطة وآمنة، من الحجز حتى إتمام الخدمة
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+            
+            <!-- Step 1 -->
+            <div class="reveal relative">
+                <div class="bg-white rounded-2xl p-7 text-center card-hover border border-slate-200 h-full">
+                    <div class="w-16 h-16 bg-primary-100 rounded-2xl flex items-center justify-center mx-auto mb-5 relative">
+                        <i class="fas fa-search text-primary-700 text-2xl"></i>
+                        <span class="absolute -top-2 -right-2 w-7 h-7 bg-primary-700 text-white rounded-full flex items-center justify-center text-xs font-bold">1</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">اختر الخدمة</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        حدد نوع الخدمة وموقعك، وسنعرض لك أفضل الحرفيين القريبين منك
+                    </p>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="reveal relative">
+                <div class="bg-white rounded-2xl p-7 text-center card-hover border border-slate-200 h-full">
+                    <div class="w-16 h-16 bg-accent-100 rounded-2xl flex items-center justify-center mx-auto mb-5 relative">
+                        <i class="fas fa-shield-halved text-accent-600 text-2xl"></i>
+                        <span class="absolute -top-2 -right-2 w-7 h-7 bg-accent-500 text-white rounded-full flex items-center justify-center text-xs font-bold">2</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">ادفع العربون</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        ادفع عربوناً صغيراً (10%) عبر المنصة لضمان الحجز والالتزام
+                    </p>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="reveal relative">
+                <div class="bg-white rounded-2xl p-7 text-center card-hover border border-slate-200 h-full">
+                    <div class="w-16 h-16 bg-emerald-100 rounded-2xl flex items-center justify-center mx-auto mb-5 relative">
+                        <i class="fas fa-phone-volume text-emerald-600 text-2xl"></i>
+                        <span class="absolute -top-2 -right-2 w-7 h-7 bg-emerald-600 text-white rounded-full flex items-center justify-center text-xs font-bold">3</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">يتصل بك الحرفي</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        يتواصل معك الحرفي المعتمد لتأكيد الموعد والتفاصيل
+                    </p>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="reveal relative">
+                <div class="bg-white rounded-2xl p-7 text-center card-hover border border-slate-200 h-full">
+                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-5 relative">
+                        <i class="fas fa-hand-holding-dollar text-blue-600 text-2xl"></i>
+                        <span class="absolute -top-2 -right-2 w-7 h-7 bg-blue-600 text-white rounded-full flex items-center justify-center text-xs font-bold">4</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">ادفع الباقي</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        بعد إتمام الخدمة بنجاح، تدفع المبلغ المتبقي للحرفي مباشرة
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============ TRUST / WHY US ============ -->
+<section id="trust" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            
+            <div class="reveal">
+                <span class="text-primary-600 font-bold text-sm uppercase tracking-wider">لماذا معلم؟</span>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 mt-3 mb-6 leading-tight">
+                    الثقة المالية،<br>
+                    <span class="gradient-text">قلب منصتنا</span>
+                </h2>
+                <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                    المشكلة في السوق ليست في إيجاد حرفي، بل في الثقة. لذلك بنينا نظاماً كاملاً يحمي الطرفين من أول لحظة.
+                </p>
+
+                <div class="space-y-4">
+                    <div class="flex gap-4 p-4 rounded-xl hover:bg-slate-50 transition">
+                        <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-shield-halved text-emerald-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 mb-1">عربون محمي (Escrow)</h3>
+                            <p class="text-slate-600 text-sm">أموالك محتجزة بأمان، ولا تُحوَّل للحرفي إلا بعد إتمام الخدمة</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 p-4 rounded-xl hover:bg-slate-50 transition">
+                        <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-id-card text-blue-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 mb-1">تحقق صارم من الحرفيين</h3>
+                            <p class="text-slate-600 text-sm">التحقق من الهوية، السجل العدلي، والخبرة قبل الاعتماد</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 p-4 rounded-xl hover:bg-slate-50 transition">
+                        <div class="w-12 h-12 bg-accent-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-star text-accent-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 mb-1">تقييمات حقيقية وشفافة</h3>
+                            <p class="text-slate-600 text-sm">تقييمات فقط من عملاء أنجزوا خدمات فعلية عبر المنصة</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 p-4 rounded-xl hover:bg-slate-50 transition">
+                        <div class="w-12 h-12 bg-pink-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-rotate-left text-pink-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 mb-1">ضمان الإرجاع الكامل</h3>
+                            <p class="text-slate-600 text-sm">إذا لم يحضر الحرفي، يُعاد عربونك كاملاً بدون أسئلة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visual: Shield / Protection -->
+            <div class="reveal relative">
+                <div class="relative bg-gradient-to-br from-primary-50 via-white to-accent-50 rounded-3xl p-10 border border-primary-100">
+                    <div class="absolute inset-0 bg-grid-slate-100 opacity-30 rounded-3xl" style="background-image: radial-gradient(circle, rgba(15,118,110,0.15) 1px, transparent 1px); background-size: 24px 24px;"></div>
+                    
+                    <div class="relative flex items-center justify-center">
+                        <div class="w-40 h-40 md:w-56 md:h-56 bg-gradient-to-br from-primary-600 to-primary-800 rounded-full flex items-center justify-center shadow-2xl shadow-primary-500/40 animate-float-slow">
+                            <i class="fas fa-shield-halved text-white text-6xl md:text-7xl"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="relative mt-8 grid grid-cols-2 gap-3">
+                        <div class="bg-white rounded-xl p-3 text-center shadow-md">
+                            <p class="text-2xl font-extrabold text-primary-700">100%</p>
+                            <p class="text-xs text-slate-500">حماية للعربون</p>
+                        </div>
+                        <div class="bg-white rounded-xl p-3 text-center shadow-md">
+                            <p class="text-2xl font-extrabold text-emerald-600">24/7</p>
+                            <p class="text-xs text-slate-500">دعم ومتابعة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="py-16 bg-gradient-to-r from-primary-800 to-primary-700 relative overflow-hidden">
+    <div class="absolute inset-0 hero-pattern"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 text-center text-white">
+            <div>
+                <p class="text-4xl md:text-5xl font-extrabold text-accent-400 mb-2">500+</p>
+                <p class="text-sm md:text-base text-primary-100 font-medium">حرفي معتمد</p>
+            </div>
+            <div>
+                <p class="text-4xl md:text-5xl font-extrabold text-accent-400 mb-2">12</p>
+                <p class="text-sm md:text-base text-primary-100 font-medium">مدينة مغربية</p>
+            </div>
+            <div>
+                <p class="text-4xl md:text-5xl font-extrabold text-accent-400 mb-2">8K+</p>
+                <p class="text-sm md:text-base text-primary-100 font-medium">خدمة منجزة</p>
+            </div>
+            <div>
+                <p class="text-4xl md:text-5xl font-extrabold text-accent-400 mb-2">4.8</p>
+                <p class="text-sm md:text-base text-primary-100 font-medium">تقييم العملاء ⭐</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FOR ARTISANS ============ -->
+<section id="artisans" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            
+            <!-- Visual -->
+            <div class="reveal order-2 lg:order-1">
+                <div class="relative bg-gradient-to-br from-accent-50 to-orange-50 rounded-3xl p-8 border border-accent-100">
+                    <div class="bg-white rounded-2xl shadow-xl p-6 max-w-sm mx-auto">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-xs font-bold text-slate-500">لوحة تحكم الحرفي</span>
+                            <i class="fas fa-chart-line text-primary-500"></i>
+                        </div>
+                        <p class="text-xs text-slate-400 mb-1">مدخول هذا الشهر</p>
+                        <p class="text-3xl font-extrabold text-slate-900 mb-4">8,450 <span class="text-sm text-slate-500">درهم</span></p>
+                        <div class="flex gap-1 mb-4 items-end h-16">
+                            <div class="flex-1 bg-primary-200 rounded-t" style="height: 40%"></div>
+                            <div class="flex-1 bg-primary-300 rounded-t" style="height: 60%"></div>
+                            <div class="flex-1 bg-primary-400 rounded-t" style="height: 50%"></div>
+                            <div class="flex-1 bg-primary-500 rounded-t" style="height: 75%"></div>
+                            <div class="flex-1 bg-primary-600 rounded-t" style="height: 90%"></div>
+                            <div class="flex-1 bg-accent-500 rounded-t" style="height: 100%"></div>
+                            <div class="flex-1 bg-primary-300 rounded-t" style="height: 55%"></div>
+                        </div>
+                        <div class="bg-emerald-50 border border-emerald-200 rounded-lg p-3 flex items-center gap-2">
+                            <i class="fas fa-arrow-trend-up text-emerald-600"></i>
+                            <span class="text-xs font-bold text-emerald-700">+40% هذا الشهر</span>
+                        </div>
+                    </div>
+                    
+                    <div class="absolute -top-3 -right-3 bg-white shadow-lg rounded-xl px-3 py-2 flex items-center gap-2">
+                        <i class="fas fa-bell text-accent-500"></i>
+                        <span class="text-xs font-bold">طلب جديد!</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content -->
+            <div class="reveal order-1 lg:order-2">
+                <span class="text-accent-600 font-bold text-sm uppercase tracking-wider">للحرفيين</span>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 mt-3 mb-6 leading-tight">
+                    زد مدخولك،<br>
+                    <span class="gradient-text">واشتغل باحترافية</span>
+                </h2>
+                <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                    انضم إلى شبكة معلم وكن جزءاً من منصة تجلب لك عملاء جدد كل يوم، بدفعات مضمونة وسمعة تبنيها بنفسك.
+                </p>
+
+                <div class="space-y-4 mb-10">
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-emerald-500 text-xl mt-1"></i>
+                        <div>
+                            <h3 class="font-bold text-slate-900">عملاء جدد يومياً</h3>
+                            <p class="text-sm text-slate-600">طلبات مباشرة من عملاء جادين في مدينتك</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-emerald-500 text-xl mt-1"></i>
+                        <div>
+                            <h3 class="font-bold text-slate-900">دفعات مضمونة</h3>
+                            <p class="text-sm text-slate-600">عربون محجوز مسبقاً، ولا مخاطر عدم الدفع</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-emerald-500 text-xl mt-1"></i>
+                        <div>
+                            <h3 class="font-bold text-slate-900">لوحة تحكم بسيطة</h3>
+                            <p class="text-sm text-slate-600">إدارة طلباتك وأسعارك بسهولة، بالعربية أو الفرنسية</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-emerald-500 text-xl mt-1"></i>
+                        <div>
+                            <h3 class="font-bold text-slate-900">سمعة تبنيها بنفسك</h3>
+                            <p class="text-sm text-slate-600">تقييمات حقيقية تفتح لك أبواب المزيد من الطلبات</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#cta" class="inline-flex items-center gap-2 bg-primary-700 hover:bg-primary-800 text-white font-bold px-8 py-4 rounded-xl shadow-lg transition transform hover:-translate-y-0.5">
+                    <i class="fas fa-user-plus"></i>
+                    سجل كحرفي الآن
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="py-20 md:py-28 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+            <span class="text-primary-600 font-bold text-sm uppercase tracking-wider">شهادات</span>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 mt-3 mb-4">
+                تجارب حقيقية، ثقة متجددة
+            </h2>
+            <p class="text-lg text-slate-600">ماذا يقول عملاؤنا وحرفيونا؟</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+            
+            <!-- Testimonial 1 -->
+            <div class="reveal bg-white rounded-2xl p-7 border border-slate-200 card-hover">
+                <div class="flex gap-1 mb-4">
+                    <i class="fas fa-star text-accent-500"></i>
+                    <i class="fas fa-star text-accent-500"></i>
+                    <i class="fas fa-star text-accent-500"></i>
+                    <i class="fas fa-star text-accent-500"></i>
+                    <i class="fas fa-star text-accent-500"></i>
+                </div>
+                <p class="text-slate-700 leading-relaxed mb-6">
+                    "كان عندي تسرب في الليل، حجزت حرفي في 10 دقائق. خدمة ممتازة والثقة كاملة. هادشي اللي كنت محتاجة."
+                </p>
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 bg-gradient-to-br from-pink-500 to-rose-600 rounded-full flex items-center justify-center text-white font-bold">س</div>
+                    <div>
+                        <p class="font-bold text-slate-900">سعاد م.</p>
+                        <p class="text-xs text-slate-500">الدار البيضاء</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="reveal bg-white rounded-2xl p-7 border border-slate-200 card-hover">
+                <div class="flex gap-1 mb-4">
+                    <i class="fas fa-star text-accent-500"></i>
+                    <i class="fas fa-star text-accent-500"></i>
+                    <i class="fas fa-star text-accent-500"></i>
+                    <i class="fas fa-star text-accent-500"></i>
+                    <i class="fas fa-star text-accent-500"></i>
+                </div>
+                <p class="text-slate-700 leading-relaxed mb-6">
+                    "أخيراً وجدت منصة كتعطيك الضمان. العربون صغير والباقي بعد الخدمة. الحرفي كان محترف ومحترم."
+                </p>
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-full flex items-center justify-center text-white font-bold">ر</div>
+                    <div>
+                        <p class="font-bold text-slate-900">رشيد ب.</p>
+                        <p class="text-xs text-slate-500">الرباط</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 3 (Artisan) -->
+            <div class="reveal bg-gradient-to-br from-primary-700 to-primary-900 rounded-2xl p-7 text-white card-hover">
+                <div class="flex gap-1 mb-4">
+                    <i class="fas fa-star text-accent-400"></i>
+                    <i class="fas fa-star text-accent-400"></i>
+                    <i class="fas fa-star text-accent-400"></i>
+                    <i class="fas fa-star text-accent-400"></i>
+                    <i class="fas fa-star text-accent-400"></i>
+                </div>
+                <p class="text-primary-50 leading-relaxed mb-6">
+                    "كنت كنقلب على العملاء، دابا هوما كيوصلو عندي. زاد مدخولي بـ40% في 3 شهور. وأحسن شي هو الدفعات المضمونة."
+                </p>
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 bg-accent-500 rounded-full flex items-center justify-center text-white font-bold">ي</div>
+                    <div>
+                        <p class="font-bold">يوسف الإدريسي</p>
+                        <p class="text-xs text-primary-200">حرفي معتمد - مراكش</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="py-20 md:py-28 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center mb-16 reveal">
+            <span class="text-primary-600 font-bold text-sm uppercase tracking-wider">الأسئلة الشائعة</span>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 mt-3 mb-4">
+                عندك سؤال؟ عندنا جواب
+            </h2>
+        </div>
+
+        <div class="space-y-3">
+            
+            <div class="faq-item bg-white border border-slate-200 rounded-2xl overflow-hidden reveal">
+                <button class="w-full flex items-center justify-between p-5 text-right hover:bg-slate-50 transition">
+                    <span class="font-bold text-slate-900">كيفاش كنختار الحرفي المناسب؟</span>
+                    <i class="fas fa-plus text-primary-600 faq-icon"></i>
+                </button>
+                <div class="faq-content px-5 pb-5 text-slate-600 leading-relaxed">
+                    بعد تحديد نوع الخدمة والموقع، تعرض لك المنصة قائمة بالحرفيين الأقرب إليك، مع تقييماتهم وخبراتهم وأسعارهم. يمكنك اختيار الحرفي الذي يناسبك بناءً على هذه المعلومات.
+                </div>
+            </div>
+
+            <div class="faq-item bg-white border border-slate-200 rounded-2xl overflow-hidden reveal">
+                <button class="w-full flex items-center justify-between p-5 text-right hover:bg-slate-50 transition">
+                    <span class="font-bold text-slate-900">شحال كيكون مبلغ العربون؟</span>
+                    <i class="fas fa-plus text-primary-600 faq-icon"></i>
+                </button>
+                <div class="faq-content px-5 pb-5 text-slate-600 leading-relaxed">
+                    العربون عادة يكون حوالي 10% من قيمة الخدمة المتوقعة، وبحد أدنى 30 درهم. هذا المبلغ يُخصم كاملاً من فاتورة الحرفي، وليس رسوماً إضافية.
+                </div>
+            </div>
+
+            <div class="faq-item bg-white border border-slate-200 rounded-2xl overflow-hidden reveal">
+                <button class="w-full flex items-center justify-between p-5 text-right hover:bg-slate-50 transition">
+                    <span class="font-bold text-slate-900">واش كنسترجع فلوسي إلا ما جاش الحرفي؟</span>
+                    <i class="fas fa-plus text-primary-600 faq-icon"></i>
+                </button>
+                <div class="faq-content px-5 pb-5 text-slate-600 leading-relaxed">
+                    نعم، وبكل بساطة. إذا لم يحضر الحرفي في الموعد المتفق عليه أو ألغى الحجز، يُعاد عربونك كاملاً إلى حسابك خلال 48 ساعة، بدون أي أسئلة.
+                </div>
+            </div>
+
+            <div class="faq-item bg-white border border-slate-200 rounded-2xl overflow-hidden reveal">
+                <button class="w-full flex items-center justify-between p-5 text-right hover:bg-slate-50 transition">
+                    <span class="font-bold text-slate-900">كيفاش كنتحقق من جودة الخدمة؟</span>
+                    <i class="fas fa-plus text-primary-600 faq-icon"></i>
+                </button>
+                <div class="faq-content px-5 pb-5 text-slate-600 leading-relaxed">
+                    كل حرفي يخضع لعملية تحقق صارمة قبل الاعتماد (الهوية، السجل العدلي، الخبرة). بالإضافة إلى ذلك، نظام التقييمات من عملاء حقيقيين يضمن الشفافية، وأي حرفي ينزل تحت 4 نجوم يتم مراجعة حسابه.
+                </div>
+            </div>
+
+            <div class="faq-item bg-white border border-slate-200 rounded-2xl overflow-hidden reveal">
+                <button class="w-full flex items-center justify-between p-5 text-right hover:bg-slate-50 transition">
+                    <span class="font-bold text-slate-900">واش المنصة كنخدمو في جميع مدن المغرب؟</span>
+                    <i class="fas fa-plus text-primary-600 faq-icon"></i>
+                </button>
+                <div class="faq-content px-5 pb-5 text-slate-600 leading-relaxed">
+                    حالياً نعمل في 12 مدينة رئيسية (الدار البيضاء، الرباط، مراكش، فاس، طنجة، أكادير، مكناس، وجدة، تطوان، القنيطرة، سلا، ومراكش)، ونعمل باستمرار على توسيع التغطية لتشمل كل المغرب.
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section id="cta" class="py-20 md:py-28 bg-gradient-to-br from-primary-800 via-primary-700 to-primary-900 relative overflow-hidden">
+    <div class="absolute inset-0 hero-pattern"></div>
+    <div class="absolute top-10 right-10 w-64 h-64 bg-accent-500/20 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-10 left-10 w-80 h-80 bg-primary-500/20 rounded-full blur-3xl"></div>
+
+    <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white reveal">
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold mb-6 leading-tight">
+            جاهز تجرب أول خدمة؟
+        </h2>
+        <p class="text-lg md:text-xl text-primary-100 mb-10 max-w-2xl mx-auto">
+            احجز الآن بثقة، وادفع عربوناً صغيراً فقط. الباقي بعد إتمام الخدمة.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="#services" class="bg-accent-500 hover:bg-accent-600 text-white font-bold px-10 py-4 rounded-xl shadow-2xl shadow-accent-500/40 transition transform hover:-translate-y-1 flex items-center justify-center gap-2">
+                <i class="fas fa-calendar-check"></i>
+                احجز خدمتك الآن
+            </a>
+            <a href="#artisans" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/30 text-white font-bold px-10 py-4 rounded-xl transition flex items-center justify-center gap-2">
+                <i class="fas fa-hard-hat"></i>
+                انضم كحرفي
+            </a>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-x-8 gap-y-3 mt-12 text-sm text-primary-100">
+            <div class="flex items-center gap-2">
+                <i class="fas fa-check text-emerald-400"></i>
+                <span>تسجيل سريع</span>
+            </div>
+            <div class="flex items-center gap-2">
+                <i class="fas fa-check text-emerald-400"></i>
+                <span>بدون رسوم خفية</span>
+            </div>
+            <div class="flex items-center gap-2">
+                <i class="fas fa-check text-emerald-400"></i>
+                <span>دعم فوري</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-slate-900 text-slate-300 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+            
+            <!-- Brand -->
+            <div class="lg:col-span-1">
+                <div class="flex items-center gap-2 mb-4">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary-500 to-primary-700 rounded-xl flex items-center justify-center">
+                        <i class="fas fa-tools text-white"></i>
+                    </div>
+                    <span class="text-xl font-extrabold text-white">معلم</span>
+                </div>
+                <p class="text-sm leading-relaxed mb-4">
+                    منصة الخدمات المنزلية الموثوقة في المغرب. حرفيون معتمدون، عربون محمي، وضمان كامل.
+                </p>
+                <div class="flex gap-3">
+                    <a href="#" class="w-9 h-9 bg-slate-800 hover:bg-primary-600 rounded-lg flex items-center justify-center transition">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="w-9 h-9 bg-slate-800 hover:bg-primary-600 rounded-lg flex items-center justify-center transition">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="w-9 h-9 bg-slate-800 hover:bg-primary-600 rounded-lg flex items-center justify-center transition">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="w-9 h-9 bg-slate-800 hover:bg-primary-600 rounded-lg flex items-center justify-center transition">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Links 1 -->
+            <div>
+                <h3 class="text-white font-bold mb-4">المنصة</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-primary-400 transition">من نحن</a></li>
+                    <li><a href="#services" class="hover:text-primary-400 transition">الخدمات</a></li>
+                    <li><a href="#how" class="hover:text-primary-400 transition">كيف نعمل</a></li>
+                    <li><a href="#artisans" class="hover:text-primary-400 transition">انضم كحرفي</a></li>
+                </ul>
+            </div>
+
+            <!-- Links 2 -->
+            <div>
+                <h3 class="text-white font-bold mb-4">الدعم</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#faq" class="hover:text-primary-400 transition">الأسئلة الشائعة</a></li>
+                    <li><a href="#" class="hover:text-primary-400 transition">سياسة الخصوصية</a></li>
+                    <li><a href="#" class="hover:text-primary-400 transition">الشروط والأحكام</a></li>
+                    <li><a href="#" class="hover:text-primary-400 transition">اتصل بنا</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h3 class="text-white font-bold mb-4">تواصل معنا</h3>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-center gap-2">
+                        <i class="fas fa-envelope text-primary-400"></i>
+                        <a href="mailto:contact@m3allem.ma" class="hover:text-primary-400 transition">contact@m3allem.ma</a>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i class="fas fa-phone text-primary-400"></i>
+                        <a href="tel:+212500000000" class="hover:text-primary-400 transition" dir="ltr">+212 5 00 00 00 00</a>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i class="fas fa-map-marker-alt text-primary-400"></i>
+                        <span>الدار البيضاء، المغرب</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+            <p>© 2025 معلم. جميع الحقوق محفوظة.</p>
+            <p class="flex items-center gap-1">
+                صُنع بـ <i class="fas fa-heart text-red-500"></i> في المغرب
+            </p>
+        </div>
+    </div>
+</footer>
+
+<!-- ============ SCRIPTS ============ -->
+<script>
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+        const icon = menuBtn.querySelector('i');
+        icon.classList.toggle('fa-bars');
+        icon.classList.toggle('fa-times');
+    });
+
+    // Close mobile menu on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            const icon = menuBtn.querySelector('i');
+            icon.classList.add('fa-bars');
+            icon.classList.remove('fa-times');
+        });
+    });
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-item button').forEach(button => {
+        button.addEventListener('click', () => {
+            const item = button.parentElement;
+            const wasOpen = item.classList.contains('open');
+            
+            // Close all
+            document.querySelectorAll('.faq-item').forEach(faq => faq.classList.remove('open'));
+            
+            // Toggle current
+            if (!wasOpen) item.classList.add('open');
+        });
+    });
+
+    // Scroll Reveal Animation
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
